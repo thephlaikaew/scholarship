@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# จาก Desktop เอาขึ้นไปเพิ่มเติมเข้ามา ปลาทู On-Screen Keyboard บน Windows: พิมพ์ได้แม้ไม่มีคีย์บอร์ด
+# ต้องการเชคเรื่อง version จาก Desktop เอาขึ้นไปเพิ่มเติมเข้ามา ปลาทู On-Screen Keyboard บน Windows: พิมพ์ได้แม้ไม่มีคีย์บอร์ด
 =======
 
 ปลาทู ปูทาOn-Screen Keyboard บน Windows: พิมพ์ได้แม้ไม่มีคีย์บอร์ด
