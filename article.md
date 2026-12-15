@@ -2,7 +2,7 @@
 # ต้องการเชคเรื่อง version จาก Desktop เอาขึ้นไปเพิ่มเติมเข้ามา ปลาทู On-Screen Keyboard บน Windows: พิมพ์ได้แม้ไม่มีคีย์บอร์ด
 =======
 
-ปลาทู ปูทาOn-Screen Keyboard บน Windows: พิมพ์ได้แม้ไม่มีคีย์บอร์ด
+สร้าง Branch Platwo ปลาทู ปูทาOn-Screen Keyboard บน Windows: พิมพ์ได้แม้ไม่มีคีย์บอร์ด
 ===
 >>>>>>> 11d03a7e66b330031531c69a3a0d6b725fd1c94a
 
